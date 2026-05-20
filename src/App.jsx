@@ -9,15 +9,15 @@ const SONGS = {
     { title: "💔 Bakhrom Nazarov — Yuraksiz", url: "https://www.youtube.com/watch?v=rPkKgAJQEEc&list=RDrPkKgAJQEEc&start_radio=1" }
   ],
   english: [
-    { title: "🇬🇧 Ed Sheeran — Perfect", url: "https://www.youtube.com/watch?v=VIDEO_ID" },
-    { title: "🇬🇧 Billie Eilish — Ocean Eyes", url: "https://www.youtube.com/watch?v=VIDEO_ID" },
-    { title: "🇬🇧 Tom Odell — Another Love", url: "https://www.youtube.com/watch?v=VIDEO_ID" },
-    { title: "🇬🇧 Bruno Mars — Talking to the Moon", url: "https://www.youtube.com/watch?v=VIDEO_ID" },
-    { title: "✨ Indila — Love Story", url: "https://www.youtube.com/watch?v=VIDEO_ID" }
+    { title: "🇬🇧 Ed Sheeran — Perfect", url: "https://www.youtube.com/watch?v=cNGjD0VG4R8&list=RDcNGjD0VG4R8&start_radio=1" },
+    { title: "🇬🇧 Billie Eilish — Ocean Eyes", url: "https://www.youtube.com/watch?v=HQitbbtPZz8&list=RDHQitbbtPZz8&start_radio=1" },
+    { title: "🇬🇧 Tom Odell — Another Love", url: "https://www.youtube.com/watch?v=Jkj36B1YuDU&list=RDJkj36B1YuDU&start_radio=1" },
+    { title: "🇬🇧 Bruno Mars — Talking to the Moon", url: "https://www.youtube.com/watch?v=P-FrQnI3slU&list=RDP-FrQnI3slU&start_radio=1" },
+    { title: "✨ Indila — Love Story", url: "https://www.youtube.com/watch?v=2Bc9ET7XGDg&list=RD2Bc9ET7XGDg&start_radio=1" }
   ],
   russian: [
-    { title: "🎵 Jah Khalib — Лиловая", url: "https://www.youtube.com/watch?v=VIDEO_ID" },
-    { title: "🌙 Navai, MONA — Есенин", url: "https://www.youtube.com/watch?v=VIDEO_ID" }
+    { title: "🎵 Jah Khalib — Лиловая", url: "https://www.youtube.com/watch?v=F9gdk5PGdKc&list=RDF9gdk5PGdKc&start_radio=1" },
+    { title: "🌙 Navai, MONA — Есенин", url: "https://www.youtube.com/watch?v=HbCyAz0uKOw&list=RDHbCyAz0uKOw&start_radio=1" }
   ]
 };
 
